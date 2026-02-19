@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "layout-agent-foundation"
+version = "0.1.0"
+description = "Layout Agent foundation for floorplan image to canonical editable 2D plans"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Interior Design Team" }]
+dependencies = []
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
